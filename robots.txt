@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nicl18.github.io/web-5mlottery-com-2/sitemap.xml
